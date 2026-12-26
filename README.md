@@ -1,16 +1,45 @@
-## Hi there 👋
+# Hi 👋, I'm Varun KH
 
-<!--
-**varunacharya2110/varunacharya2110** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Python Full Stack Developer | BCA Graduate
 
-Here are some ideas to get you started:
+I'm an aspiring Python Full Stack Developer passionate about building web applications, backend development, and learning new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 BCA Graduate
+- 💻 Python Full Stack Developer Trainee at Pentagon Space
+- 🌱 Currently learning Python Full Stack Development
+- 🚀 Interested in Backend Development, REST APIs, and Web Applications
+- 🎯 Goal: To become a skilled Full Stack Developer
+
+### 🛠️ Technical Skills
+
+**Programming Languages**
+- Python, JavaScript
+
+**Frontend Development**
+- HTML, CSS, React.js
+
+**Backend Development**
+- Python, Django, Django REST Framework, REST APIs
+
+**Database**
+- MySQL, PostgreSQL, SQL
+
+**Tools**
+- Git, GitHub, VS Code
+
+### 🚀 Projects
+
+**1. ProjectPro – Enterprise Project Management System**
+
+- Developing a full-stack project management application.
+- Working with Django, Django REST Framework, React.js, and PostgreSQL.
+- Focused on project planning, task management, user management, and progress tracking.
+
+### 📫 Connect With Me
+
+- GitHub: https://github.com/varunacharya2110
+- LinkedIn: https://www.linkedin.com/in/varun-k-h/
+
+---
+
+⭐ Thank you for visiting my profile!
